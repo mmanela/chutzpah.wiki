@@ -1,5 +1,3 @@
-# Running Unit Tests in a TFS Build
-
 Follow the directions shown on this blog post [Javascript Unit Tests on Team Foundation Service with Chutzpah](http://blogs.msdn.com/b/visualstudioalm/archive/2012/07/09/javascript-unit-tests-on-team-foundation-service-with-chutzpah.aspx)
 
 ## FAQ
