@@ -1,5 +1,3 @@
-# Code Coverage in Chutzpah
-
 Chutzpah’s new code coverage features is built on top of the great open source library Blanket.js. When you run with code coverage enabled it will use [Blanket.js](http://blanketjs.org/) to instrument the files under test and gather the coverage results. You can perform code coverage from the command line and both Visual Studio plugins. 
 
 ## Command Line
