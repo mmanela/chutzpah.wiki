@@ -1,5 +1,3 @@
-# Chutzpah Documentation
-
 ## Samples
 The best documentation is examples so please take a look at the Samples folder in the source tree. You can also [release:download this folder|73221] to try out running them.
 
