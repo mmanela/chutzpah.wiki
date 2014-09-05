@@ -1,5 +1,3 @@
-# Running JavaScript tests with Chutzpah
-
 Chutzpah support [QUnit](http://docs.jquery.com/QUnit), [Jasmine](http://pivotal.github.com/jasmine/)  and [Mocha](http://visionmedia.github.io/mocha/) unit tests.
 
 Below are examples of a basic setup for QUnit tests:
