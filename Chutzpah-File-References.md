@@ -1,5 +1,3 @@
-# Chutzpah File References
-
 One of the most important steps to having Chutzpah successfully run your tests is to set up your file references correctly. You accomplish this in two ways. One is adding a special file reference comment at the top of your files:
 
 
