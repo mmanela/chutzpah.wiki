@@ -53,11 +53,11 @@ The chutzpah.json file supports the following properties
 
 **FrameworkVersion** - Tells Chutzpah if it should use a different version of on of the test frameworks than the default one. Currently, the only framework this works for is Jasmine. As of the 3.1.0 release Chutzpah default to Jasmine 2.0 but if you want to use the 1.0 line for Jasmine still pass "1" for FrameworkVersion.
 
-**References** - [Using the references setting]
+**References** - [Using the references setting](https://github.com/mmanela/chutzpah/wiki/references-setting)
 
-**Tests** - [Using the tests setting]
+**Tests** - [Using the tests setting](https://github.com/mmanela/chutzpah/wiki/tests-setting)
 
-**Compile** - [Using the compile setting]
+**Compile** - [Using the compile setting](https://github.com/mmanela/chutzpah/wiki/compile-setting)
 
 
 **TestFileTimeout** - The time to wait for tests in a file to finish in milliseconds
@@ -80,7 +80,7 @@ The chutzpah.json file supports the following properties
 
 **AMDBasePath** - Lets you configure Chutzpah to work in with RequireJS when you are setting a baseurl in your Require.js config. This should point to the same location. [url:See this example|https://chutzpah.codeplex.com/SourceControl/latest#Samples/RequireJS/CustomBaseUrl/].
 
-**TestPattern** - [Using the TestPattern setting]
+**TestPattern** - [Using the TestPattern setting](https://github.com/mmanela/chutzpah/wiki/testpattern-setting)
 
 !!! Examples:
 This file tells Chutzpah to use QUnit and to place the test harness next to the chutzpah.json file:
