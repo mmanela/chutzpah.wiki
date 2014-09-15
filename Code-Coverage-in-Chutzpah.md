@@ -15,14 +15,15 @@ After this command finishes you will have a two files placed in your current dir
 
 When you open the results html file you will see something like: 
 
-[image:coverageResults.png]
- 
+![](https://github.com/mmanela/chutzpah/blob/master/doc/images/coverageResults.png)
+
 
 ## Visual Studio Context Menu Extension
 
 The Visual Studio Context Menu Extension now contains a Show Code Coverage command which will perform code coverage and open the results in a browser.
 
-[image:contextCoverage.png]
+![](https://github.com/mmanela/chutzpah/blob/master/doc/images/contextCoverage.png)
+
 
 
 ## Visual Studio 2012 Test Adapter Extension
@@ -30,7 +31,7 @@ The Visual Studio Context Menu Extension now contains a Show Code Coverage comma
 For the Unit Test Explorer adapter for Visual Studio 2012 Chutzpah piggybacks on the existing “Analyze Code Coverage” menu option and uses it to run with code coverage and show the results in a browser. Ideally, Chutzpah would integrate into the code coverage reporting built into VS but I was unable to figure out a good way to plug in to that. The side effect is that when you run this command VS will open their results window first (with nothing in it) and then Chutzpah will launch its results in a browser.
 
 
-[image:adapterCoverage.png]
+![](https://github.com/mmanela/chutzpah/blob/master/doc/images/adapterCoverage.png)
 
 **NOTE:** I have noticed some performance issues when running “Analyze Code Coverage for All Tests” command. I think it might be VS doing extra work for no reason since it is trying to generate its own report.
 
