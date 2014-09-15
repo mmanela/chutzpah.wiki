@@ -1,4 +1,4 @@
-Chutzpah supports running unit tests you write in the [CoffeeScript](http://coffeescript.org/) language. You need to tell Chutzpah how to compile your files into JavaScript using the [compile setting in the chutzpah.json file|Using the compile setting]. There is an example of this for [url:CoffeeScript in the samples folder|https://chutzpah.codeplex.com/SourceControl/latest#Samples/Compilation/CoffeeScript/].
+Chutzpah supports running unit tests you write in the [CoffeeScript](http://coffeescript.org/) language. You need to tell Chutzpah how to compile your files into JavaScript using the [compile setting in the chutzpah.json file](https://github.com/mmanela/chutzpah/wiki/compile-setting). There is an example of this for [CoffeeScript in the samples folder|https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation/CoffeeScript].
 
 For example given a CoffeeScript test file that references another CoffeeScript file:
 

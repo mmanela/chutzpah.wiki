@@ -1,4 +1,4 @@
-As of version 3.0 Chutzpah has specialized support for running tests using RequireJS. Below are two simple examples, for more complex examples which demonstrate Mocha, Jasmine, Qunit and TypeScript please check out the [url:Samples folder|https://chutzpah.codeplex.com/SourceControl/latest#Samples/] in the source tree.
+As of version 3.0 Chutzpah has specialized support for running tests using RequireJS. Below are two simple examples, for more complex examples which demonstrate Mocha, Jasmine, Qunit and TypeScript please check out the [Samples folder|https://github.com/mmanela/chutzpah/tree/master/Samples/] in the source tree.
 
 ## RequireJS with QUnit using JavaScript
 
