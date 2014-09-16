@@ -31,13 +31,13 @@ Many users of TypeScript and CoffeeScript use IDE tooling which will already pro
 
 ### Examples 
 
-As part of this release I have included several examples which show different combinations of these settings. Below I will highlight three examples. One runs your compilation code using a .bat file, one uses a .ps1 file and the last runs an MSBuild project file. For each of these samples I will cover some interesting parts but for a complete picture please [url:browse the full code of the samples|https://chutzpah.codeplex.com/SourceControl/latest#Samples/Compilation/].
+As part of this release I have included several examples which show different combinations of these settings. Below I will highlight three examples. One runs your compilation code using a .bat file, one uses a .ps1 file and the last runs an MSBuild project file. For each of these samples I will cover some interesting parts but for a complete picture please [browse the full code of the samples](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation).
 
 All of the samples below assume you have tsc.exe in your system path.
 
 **Using a .bat file**
 
-[url:This sample|https://chutzpah.codeplex.com/SourceControl/latest#Samples/Compilation/TypeScript/] demonstrates compiling TypeScript files in place using a .bat filed called compile.bat.
+[This sample](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation/TypeScript) demonstrates compiling TypeScript files in place using a .bat filed called compile.bat.
 
 _chutzpah.json_
 
@@ -73,7 +73,7 @@ A couple interesting things about this example:
 
 **Using a .ps1 file**
 
-[url:This sample|https://chutzpah.codeplex.com/SourceControl/latest#Samples/Compilation/TypeScriptPowershell/] demonstrates compiling TypeScript files to a out directory using a PowerShell file.
+[This sample](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation/TypeScriptPowershell) demonstrates compiling TypeScript files to a out directory using a PowerShell file.
 
 _chutzpah.json_
 
@@ -108,7 +108,7 @@ A couple interesting things about this example:
 
 **Using an MSBuild project file**
 
-[url:This sample|https://chutzpah.codeplex.com/SourceControl/latest#Samples/Compilation/TypeScriptMsbuild/] demonstrates compiling TypeScript files to an out directory by executing a target in an MSBuild project file.
+[This sample](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation/TypeScriptMsbuild) demonstrates compiling TypeScript files to an out directory by executing a target in an MSBuild project file.
 
 _chutzpah.json_
 
