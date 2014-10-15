@@ -14,7 +14,7 @@ If you want to include a whole directory of files you can just specify a folder:
 
 Chutzpah will the recursively scan that folder to find all references.
 
-The other way to add references is using the references setting in the [Chutzpah.json Settings File]:
+The other way to add references is using the references setting in the [Chutzpah.json Settings File](https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File):
 
 
     {
