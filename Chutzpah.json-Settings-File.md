@@ -31,8 +31,6 @@ The settings file is a text file with json content of the following format:
 
         "Tests": [],
 
-        "CoffeeScriptBareMode": "true|false",
-
         "CustomTestHarnessPath": "<Path to custom test harness file>",
 
         "Compile": <A compile configuration object>,
@@ -41,10 +39,7 @@ The settings file is a text file with json content of the following format:
 
         "AMDBasePath": "<Path to same location that your Require.js config baseurl points to>",
 
-        "TypeScriptCodeGenTarget" : "ES3|ES5",
-
-        "TypeScriptModuleKind" : "CommonJS|AMD",
-
+       "UserAgent": "<Custom user agent to use during testing>"
     }
 
 The chutzpah.json file supports the following properties
@@ -75,8 +70,6 @@ The chutzpah.json file supports the following properties
 **CodeCoverageExcludes** - The collection code coverage file patterns to exclude in coverage. These are in glob format. If you specify none no files are excluded.
 
 **CustomTestHarnessPath** - The CustomTestHarnessPath setting allows you to override the default template Chutzpah uses for the HTML test harness. This is an advanced feature which should only be used as a last resort. Read how to use it in [Customizable HTML harness generation](https://github.com/mmanela/chutzpah/wiki/Customizable-HTML-harness-generation).
-
-**CoffeeScriptBareMode** - The CoffeeScriptBareMode indicates if you want CoffeeScript compilation to output scripts in bare mode or not. In bare mode CoffeeScript won’t wrap the generated JavaScript in a function to protect the scope. The default value is true.
 
 **AMDBasePath** - Lets you configure Chutzpah to work in with RequireJS when you are setting a baseurl in your Require.js config. This should point to the same location. [See this example](https://github.com/mmanela/chutzpah/tree/master/Samples/RequireJS/CustomBaseUrl).
 
