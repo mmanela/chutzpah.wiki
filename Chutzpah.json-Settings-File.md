@@ -39,7 +39,7 @@ The settings file is a text file with json content of the following format:
 
         "AMDBasePath": "<Path to same location that your Require.js config baseurl points to>",
 
-       "UserAgent": "<Custom user agent to use during testing>"
+        "UserAgent": "<Custom user agent to use during testing>"
     }
 
 The chutzpah.json file supports the following properties
