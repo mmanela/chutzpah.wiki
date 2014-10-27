@@ -19,14 +19,14 @@ This file shows a few different ways you can write the test settings.
 
     {
         "Tests": [
-            { "Include": "**test1**" },
+            { "Include": "*test1*" },
             { "Path": "Dir3/test.js"},
-            { "Path": "Dir1", "Include": "**.js", "Exclude": "**test4.js" },
+            { "Path": "Dir1", "Include": "*.js", "Exclude": "*test4.js" },
             { "Path": "Dir2" }
         ]
     }
 
 * Line #3 – Includes all tests that contain test1 in its path. This is in glob format.
 * Line #4 – Includes the file Dir3/test.js (relative to the chtuzpah.json path).
-* Line #5 – Includes all **.js files in the folder Dir1 except test4.js.  (Include/Exclude in glob format)
+* Line #5 – Includes all *.js files in the folder Dir1 except test4.js.  (Include/Exclude in glob format)
 * Line #6 – Includes all files in Dir2
