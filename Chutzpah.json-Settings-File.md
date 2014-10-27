@@ -96,7 +96,7 @@ When run with Code Coverage this file tells Chutzpah to exclude files named jque
 
     {
         "CodeCoverageExcludes": ["*\\jquery.js"],
-        "CodeCoverageIncludes": ["**query.js", "**\\dog.js"]
+        "CodeCoverageIncludes": ["*query.js", "*\\dog.js"]
     } 
 
 
