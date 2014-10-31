@@ -59,10 +59,8 @@ _chutzpah.json_
 
 _compile.bat_
 
-    {{
     @echo off
     tsc src/code.ts test/test.ts --sourcemap 
-    }}
 
 A couple interesting things about this example:
 
