@@ -39,7 +39,9 @@ The settings file is a text file with json content of the following format:
 
         "AMDBasePath": "<Path to same location that your Require.js config baseurl points to>",
 
-        "UserAgent": "<Custom user agent to use during testing>"
+        "UserAgent": "<Custom user agent to use during testing>",
+
+        "Transforms": []
     }
 
 The chutzpah.json file supports the following properties
@@ -74,6 +76,8 @@ The chutzpah.json file supports the following properties
 **AMDBasePath** - Lets you configure Chutzpah to work in with RequireJS when you are setting a baseurl in your Require.js config. This should point to the same location. [See this example](https://github.com/mmanela/chutzpah/tree/master/Samples/RequireJS/CustomBaseUrl).
 
 **TestPattern** - [Using the TestPattern setting](https://github.com/mmanela/chutzpah/wiki/testpattern-setting)
+
+**Transforms** - [Using the Transforms setting](https://github.com/mmanela/chutzpah/wiki/transforms-setting)
 
 !!! Examples:
 This file tells Chutzpah to use QUnit and to place the test harness next to the chutzpah.json file:
