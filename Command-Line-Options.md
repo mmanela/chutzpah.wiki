@@ -25,8 +25,8 @@
       /coverage              : Enable coverage collection
       /coverageIncludes pat  : Only instrument files that match the given shell patterns (in glob format), comma separated.
       /coverageExcludes pat  : Don't instrument files that match the given shell pattern (in glob format), comma separated.
-      /compilercachefile     : File where compiled scripts can be cached. Defaults to a file in the temp directory.
-      /compilercachesize     : The maximum size of the cache in Mb. Defaults to 32Mb.
       /testMode              : The mode to test in (All, Html, AllExceptHTML, TypeScript, CoffeeScript, JavaScript)
       /showFailureReport     : Show a failure report after the test run. Usefull if you have a large number of tests.
       /junit filename        : output results to JUnit-style XML file
+      /lcov filename        : outputs results as LCOV data for further processing
+      /trx filename        : output results to Visual Studio Trx file
