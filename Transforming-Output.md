@@ -12,4 +12,4 @@ In the settings file, the transformers to run are configured via the [Transforms
 | ---- | ------ |
 | junit | Outputs results to a JUnit-style XML file |
 | lcov | Outputs results as LCOV data for further processing |
-| trx | Output results as a Visual Studio Trx file |
+| trx | Output results to a Visual Studio Trx file |
