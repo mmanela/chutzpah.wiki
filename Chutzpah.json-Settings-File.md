@@ -79,7 +79,7 @@ The chutzpah.json file supports the following properties
 
 **Transforms** - [Using the Transforms setting](https://github.com/mmanela/chutzpah/wiki/transforms-setting)
 
-!!! Examples:
+### Examples:
 This file tells Chutzpah to use QUnit and to place the test harness next to the chutzpah.json file:
 
     {
