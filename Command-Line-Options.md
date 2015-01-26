@@ -28,5 +28,5 @@
       /testMode              : The mode to test in (All, Html, AllExceptHTML, TypeScript, CoffeeScript, JavaScript)
       /showFailureReport     : Show a failure report after the test run. Usefull if you have a large number of tests.
       /junit filename        : output results to JUnit-style XML file
-      /lcov filename        : outputs results as LCOV data for further processing
-      /trx filename        : output results to Visual Studio Trx file
+      /lcov filename         : outputs results as LCOV data for further processing
+      /trx filename          : output results to Visual Studio Trx file
