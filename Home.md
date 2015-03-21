@@ -11,7 +11,7 @@ The best documentation is examples so please take a look at the [Samples folder]
 * [Running unit tests written in TypeScript](https://github.com/mmanela/chutzpah/wiki/running-unit-tests-written-in-typescript)
 * [Jasmine v1 or v2](https://github.com/mmanela/chutzpah/wiki/jasmine-1.0-vs-2.0)
 * [Showing code coverage](https://github.com/mmanela/chutzpah/wiki/code-coverage-in-chutzpah)
-* [Running unit tests in a TFS Build](https://github.com/mmanela/chutzpah/wiki/running-unit-in-a-tfs-build)
+* [Running unit tests in a TFS Build](https://github.com/mmanela/chutzpah/wiki/Running-Unit-Tests-in-a-TFS-Build)
 * [Running against a remote url](https://github.com/mmanela/chutzpah/wiki/running-against-a-remote-url)
 * [Customizable test harness generation](https://github.com/mmanela/chutzpah/wiki/customizable-html-harness-generation)
 * [Visual Studio Extensions](https://github.com/mmanela/chutzpah/wiki/chutzpah-visual-studio-extensions)
