@@ -6,10 +6,16 @@ When Chutzpah is run on a file (lets say test.js) it scans the current directory
 
 The settings file is a text file with json content of the following format:
 
-    {
+    {        
         "Framework": "qunit|jasmine|mocha",
 
         "FrameworkVersion": "",
+
+        "EnableTestFileBatching": "true|false",
+
+        "InheritFromParent": "true|false",
+
+        "IgnoreResourceLoadingErrors": "true|false"
         
         "TestFileTimeout": "<Timeout in milliseconds>",
         
@@ -49,6 +55,12 @@ The chutzpah.json file supports the following properties
 **Framework** – Determines what testing framework to use. This will override the other detection methods. This is helpful if Chutzpah is having trouble figuring out what your intended framework is. If left out Chutzpah will automatically try to detect the framework.
 
 **FrameworkVersion** - Tells Chutzpah if it should use a different version of on of the test frameworks than the default one. Currently, the only framework this works for is Jasmine. As of the 3.1.0 release Chutzpah default to Jasmine 2.0 but if you want to use the 1.0 line for Jasmine still pass "1" for FrameworkVersion.
+
+**EnableTestFileBatching** - Batch all test files for this chutzpah.json file in one test harness. This can be a big performance win since you are not paying the cost of multiple invocations of test harness. The trade off is you lose isolation so one test can affect another. One way to use this is to create multiple chutzpah.json files for your isolation boundaries (or logical areas) then chutzpah can create one harness per area and paralleize across your areas.
+
+**InheritFromParent** - Walk up the tree from the current directory to find a parent chutzpah.json file to inherit from. Most properties are simply overridden in a child chutzpah.json file if they exist in both. Howevever, for properties like **References** and **Transforms** it will **add** to the existing list. This helps enable the scenario where you have common references in a parent chutzpah.json file and only have area specific references in a child one. The **Tests** setting **does not** inherit.
+
+**IgnoreResourceLoadingErrors** - Suppress errors that are reported when a script request to load a url (e.g. xhr/script/image) fails
 
 **References** - [Using the references setting](https://github.com/mmanela/chutzpah/wiki/references-setting)
 
