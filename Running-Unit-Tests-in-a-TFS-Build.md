@@ -2,7 +2,7 @@ Follow the directions shown on this blog post [Javascript Unit Tests on Team Fou
 
 ## FAQ
 
-* How can I get my Chutzpah to run test files besides *.js ones?
+* *No longer needed with version 4.0* How can I get my Chutzpah to run test files besides *.js ones?
 
 You need to include a test settings file indicating what file type you want to run. By default it assumes only .js but if you would like Chutzpah to run more  add a testing.runsettings file with the following content and add it to your build/test run configuration.
 
