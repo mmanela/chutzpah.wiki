@@ -20,7 +20,7 @@ The other way to add references is using the references setting in the [Chutzpah
     {
         "References": [
             { "Path": "someDependency.js" },
-            { "Path": "some/folder", "Include": "**.js", "Exclude": "**Resource*" }
+            { "Path": "some/folder", "Includes": ["**.js"], "Excludes": ["**Resource*"] }
         ]
     }
 
