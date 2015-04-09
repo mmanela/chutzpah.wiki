@@ -3,8 +3,8 @@ The references setting allows you to specify which files/folders to use/scan to 
 | Name | Description |
 | ---- | ----------- |
 | Path |	The path to either a file or a folder. If given a folder, it will be scanned recursively. This path can be relative to the location of the chutzpah.json file. |
-| Include	| This is an optional include glob pattern. This is used when the Path is a folder. Only files matching the Include pattern will be added. |
-| Exclude	| This is an optional exclude glob pattern. This is used when the path is a folder. All files matching the exclude pattern will not be added. |
+| Includes	| This is an optional array of include glob patterns. This is used when the Path is a folder. Only files matching the Include pattern will be added. |
+| Excludes	| This is an optional array of exclude glob patterns. This is used when the path is a folder. All files matching the exclude pattern will not be added. |
 | IncludeInTestHarness	| This determines if the reference should be injected into the test harness. When referencing files like .d.ts or files that you plan to load using require.js you should set this to false. Defaults to true. |
 | IsTestFrameworkFile	| Indicated that this references should be placed directly after the test framework files (like QUnit.js) in the test harness. This ensures that this file is injected into the test harness before almost all other files. Defaults to false. |
 
@@ -23,6 +23,6 @@ Include all .js files in a folder unless their name contains the word Resource:
 
     {
         "References": [
-            { "Path": "src/Code", "Include": "*.js", "Exclude": "*Resource*" }
+            { "Path": "src/Code", "Includes": ["*.js"], "Excludes": ["*Resource*"] }
         ]
     }
