@@ -11,17 +11,17 @@ For **filtering** Chutzpah will skip test files which don’t match the tests se
 | Name | Description |
 | ---- | ----------- |
 | Path |	The path to either a file or a folder. If given a folder, it will be scanned recursively. This path can be relative to the location of the chutzpah.json file. |
-| Include	| This is an optional include glob pattern. This is used when the Path is a folder. Only files matching the Include pattern will be added. |
-| Exclude	| This is an optional exclude glob pattern. This is used when the path is a folder. All files matching the exclude pattern will not be added. |
+| Includes	| This is an optional array of include glob patterns. This is used when the Path is a folder. Only files matching the Include pattern will be added. |
+| Excludes	| This is an optional array of exclude glob patterns. This is used when the path is a folder. All files matching the exclude pattern will not be added. |
 
 ## Example:
 This file shows a few different ways you can write the test settings.
 
     {
         "Tests": [
-            { "Include": "*test1*" },
+            { "Includes": ["*test1*"] },
             { "Path": "Dir3/test.js"},
-            { "Path": "Dir1", "Include": "*.js", "Exclude": "*test4.js" },
+            { "Path": "Dir1", "Includes": ["*.js"], "Excludes": ["*test4.js"] },
             { "Path": "Dir2" }
         ]
     }
