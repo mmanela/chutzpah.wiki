@@ -81,6 +81,9 @@ This is the same example as above expect with everything converted to TypeScript
       base/
         base.qunit.test.ts 
 
+    out/
+      *compiled files are put here*
+
 
 **core.ts**
 
@@ -107,17 +110,21 @@ The chutzpah.json file needed to run this sample is:
     {
        "Framework": "qunit",
        "TestHarnessReferenceMode": "AMD",
-       "TestHarnessLocationMode": "SettingsFileAdjacent",
-       "TypeScriptModuleKind": "AMD",
+       "TestHarnessLocationMode": "SettingsFileAdjacent",   
+       "AMDBaseUrl": "out",
+       "AMDAppDirectory": "./",
        "References" : [
-          { "Path": "require-2.1.8.js" },
-          { "Path": "require.d.ts", "IncludeInTestHarness": "false" },
-          { "Path": "qunit.d.ts", "IncludeInTestHarness": "false" },
-          { "Path": "base", "IncludeInTestHarness": "false" }
-        ]
+          { "Path": "require-2.1.8.js" }
+        ],
+        "Compile": {
+          "Mode": "External",
+          "Extensions": [".ts"],
+          "ExtensionsWithNoOutput": [".d.ts"],
+          "OutDirectory": "out"
+       },
     }
     
 
-This chutzpah.json file is a bit more complicated than the one in the previously.It sets **TypeScriptModuleKind** to **AMD**, which tells the TypeScript compiler to emit AMD define statements. It also has a few additional **References** path entries. There are references for the .d.ts files to satisfy type checking. Then we reference the base folder so that Chutzpah will recursively scan that folder and find all files in it. This is important since Chutzpah needs to find all the .ts files in order to convert them to JavaScript. Chutzpah will also use these discovered .ts files to generate a RequireJS map setting that maps from the original file names to the temporary names that Chutzpah creates after conversion. All of these additional path references have **IncludeInTestHarness** set to **false**. This tells Chutzpah to not generate a script reference for these files inside of the generated test harness. For the .d.ts files we don’t want script tags and for all the files in the base directory are going to load them using RequireJS so we must not include them a second time using a script tag.
+This chutzpah.json file is a bit more complicated than the one previously. This includes a compile setting with its mode set to External. This tells Chutzpah to assume some external process will compile the TypeScript code. As part of this setting you tell Chutzpah where to look for the generate .js files (in this case the out directory). In addition, the AMDBaseUrl and AMDAppDirectory properties are set. The AMDBaseUrl setting is used to configure what BaseUrl Chutzpah should use. By default if you set this Chutzpah will assume your AMD paths should be relative to it. However, in the case of compilation this is often not what you want. Since all the files are being compiled to a separare folder (called out) you would set the AMDBaseUrl to the out folder. This causes an issue though since you still want your AMDPath's generated relative to the source folder. To fix this you set the AMDAppDirectory to the root of your source tree. If you don't set this it will default to the test harness directory.
 
 For more complicated examples look at the [Samples folder](https://github.com/mmanela/chutzpah/tree/master/Samples) in the source tree.

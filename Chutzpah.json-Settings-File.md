@@ -43,7 +43,9 @@ The settings file is a text file with json content of the following format:
 
         "TestPattern": "<Regex test name pattern>",
 
-        "AMDBasePath": "<Path to same location that your Require.js config baseurl points to>",
+        "AMDBaseUrl": "<Path to same location that your Require.js config baseurl points to>",
+
+        "AMDAppDirectory": "<The root folder for your AMD paths>",
 
         "UserAgent": "<Custom user agent to use during testing>",
 
@@ -85,7 +87,9 @@ The chutzpah.json file supports the following properties
 
 **CustomTestHarnessPath** - The CustomTestHarnessPath setting allows you to override the default template Chutzpah uses for the HTML test harness. This is an advanced feature which should only be used as a last resort. Read how to use it in [Customizable HTML harness generation](https://github.com/mmanela/chutzpah/wiki/Customizable-HTML-harness-generation).
 
-**AMDBasePath** - Lets you configure Chutzpah to work in with RequireJS when you are setting a baseurl in your Require.js config. This should point to the same location. [See this example](https://github.com/mmanela/chutzpah/tree/master/Samples/RequireJS/CustomBaseUrl).
+**AMDBaseUrl** - Configures Chutzpah to work in with RequireJS when you are setting a baseurl in your Require.js config. This should point to the same location. [See this example](https://github.com/mmanela/chutzpah/tree/master/Samples/RequireJS/CustomBaseUrl).
+
+**AMDAppDirectory** - This is used in addition to the AMDBaseUrl when you have compile sources. Chutzpah uses this path to determine the right relative paths for your AMD paths. Often when compiling from a language like TypeScript or CoffeeScript you will output your entire compile tree to a new directory. In this case your baseUrl will point their BUT the AMD relative paths you want should still be relative to the source directory. [See this example](https://github.com/mmanela/chutzpah/tree/master/Samples/RequireJS/TypeScript).
 
 **TestPattern** - [Using the TestPattern setting](https://github.com/mmanela/chutzpah/wiki/testpattern-setting)
 
