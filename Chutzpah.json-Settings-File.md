@@ -33,6 +33,8 @@ The settings file is a text file with json content of the following format:
 
         "EnableCodeCoverage": "true|false|null",
 
+        "CodeCoverageSuccessPercentage": <Number from 0 to 100>
+
         "References": [],
 
         "Tests": [],
@@ -84,6 +86,8 @@ The chutzpah.json file supports the following properties
 **CodeCoverageIncludes** - The collection code coverage file patterns to include in coverage. These are in glob format. If you specify none all files are included.
 
 **CodeCoverageExcludes** - The collection code coverage file patterns to exclude in coverage. These are in glob format. If you specify none no files are excluded.
+
+**CodeCoverageSuccessPercentage** - The percentage of lines should be covered to show the coverage output as success or failure. By default, this is 60.
 
 **CustomTestHarnessPath** - The CustomTestHarnessPath setting allows you to override the default template Chutzpah uses for the HTML test harness. This is an advanced feature which should only be used as a last resort. Read how to use it in [Customizable HTML harness generation](https://github.com/mmanela/chutzpah/wiki/Customizable-HTML-harness-generation).
 
