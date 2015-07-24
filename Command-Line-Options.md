@@ -27,5 +27,6 @@
                                    : Specify more than one to add multiple environments.
                                    : (e.g. settingsFilePath;prop1=val1;prop2=val2).
       /junit filename              : output results to JUnit-style XML file
-      /lcov filename              : outputs results as LCOV data for further processing
-      /trx filename              : output results to Visual Studio Trx file
+      /lcov filename               : outputs results as LCOV data for further processing
+      /trx filename                : output results to Visual Studio Trx file
+      /nunit2 filename             : output results to NUnit-style XML file
