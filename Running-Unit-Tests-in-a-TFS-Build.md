@@ -2,20 +2,6 @@ Follow the directions shown on this blog post [Javascript Unit Tests on Team Fou
 
 ## FAQ
 
-* *No longer needed with version 4.0* How can I get my Chutzpah to run test files besides *.js ones?
-
-You need to include a test settings file indicating what file type you want to run. By default it assumes only .js but if you would like Chutzpah to run more  add a testing.runsettings file with the following content and add it to your build/test run configuration.
-
-
-    <?xml version="1.0" encoding="utf-8"?>
-    <RunSettings>
-     <ChutzpahAdapterSettings>
-       <TestingMode>All</TestingMode>
-     </ChutzpahAdapterSettings>
-    </RunSettings>
-
-
-
 * How can I enable Chutzpah tracing on the build server?
 
 You need to set the EnableTracing flag in the .runsettings file:
@@ -27,5 +13,13 @@ You need to set the EnableTracing flag in the .runsettings file:
      </ChutzpahAdapterSettings>
     </RunSettings>
 
+* How can I change Chutzpah's level of parallelism?
 
-When this is set Chutzpah will create a chutzpah.log file in the %temp% directory.
+You need to set the MaxDegreeOfParallelism property in the .runsettings file:
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <RunSettings>
+     <ChutzpahAdapterSettings>
+       <MaxDegreeOfParallelism>2</MaxDegreeOfParallelism>
+     </ChutzpahAdapterSettings>
+    </RunSettings>
