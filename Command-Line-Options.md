@@ -15,7 +15,7 @@
       /trace                       : Logs tracing information to chutzpah.log
       /openInBrowser [name]        : Launch the tests in a browser.
                                    : If optional name is provided will try to launch in that browser.
-                                   : Name can be IE, FireFox, Chrome.
+                                   : Name can be IE, Firefox, Chrome.
       /parallelism [n]             : Max degree of parallelism for Chutzpah. Defaults to number of CPUs + 1
                                    : If you specify more than 1 the test output may be a bit jumbled
       /path path                   : Adds a path to a folder or file to the list of test paths to run.
