@@ -30,10 +30,10 @@ __Run Chutzpah With -> Debugger__ when using the Chutzpah
 ![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/contextmenu_debugger.png)
 
 
-Chutzpah will then launch InternetExplorer and attach the Visual Studio Debugger to it
+Chutzpah will then launch Internet Explorer and attach the Visual Studio Debugger to it
 
 
-__NOTE:__ Before this will work you must ensure script debugging is enabled by going  Tools->Internet Options->Advanced and unchecking both __Disable script debugging__ settings.
+__NOTE:__ Before this will work you must ensure script debugging is enabled in IE by going  Tools->Internet Options->Advanced and unchecking both __Disable script debugging__ settings.
 
 ![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/IEScriptSettingsForDebugger.png)
 
