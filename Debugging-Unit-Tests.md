@@ -21,14 +21,20 @@ If you are using either of the Chutzpah Visual Studio extensions you can also (a
 
 __Debug Tests__ when using the Chutzpah Test Adapter Plugin
 
+![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/adapterDebuggerMenu.png)
+
 or
 
 __Run Chutzpah With -> Debugger__ when using the Chutzpah 
 
+![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/contextmenu_debugger.png)
 
-Chutzpah will then launch InternetExplorer and attach the Visual Studio Debugger to it.
+
+Chutzpah will then launch InternetExplorer and attach the Visual Studio Debugger to it
+
 
 __NOTE:__ Before this will work you must ensure script debugging is enabled by going  Tools->Internet Options->Advanced and unchecking both __Disable script debugging__ settings.
 
+![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/IEScriptSettingsForDebugger.png)
 
 
