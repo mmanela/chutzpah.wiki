@@ -2,10 +2,12 @@
 The best documentation is examples so please take a look at the [Samples folder](https://github.com/mmanela/chutzpah/tree/master/Samples/) in the source tree.
 
 ## Using Chutzpah
+
+* [Running JavaScript unit tests](https://github.com/mmanela/chutzpah/wiki/Running-JavaScript-tests-with-chutzpah)
+* [Debugging JavaScript unit tests](https://github.com/mmanela/chutzpah/wiki/Debugging-Unit-Tests)
 * [Chutzpah.json Settings File](https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File)
 * [Chutzpah File References](https://github.com/mmanela/chutzpah/wiki/Chutzpah-file-references)
 * [Command Line Options](https://github.com/mmanela/chutzpah/wiki/command-line-options)
-* [Running JavaScript unit tests](https://github.com/mmanela/chutzpah/wiki/Running-JavaScript-tests-with-chutzpah)
 * [Running RequireJS unit tests](https://github.com/mmanela/chutzpah/wiki/running-requirejs-unit-tests)
 * [Running unit tests written in CoffeeScript](https://github.com/mmanela/chutzpah/wiki/running-unit-tests-written-in-coffeescript)
 * [Running unit tests written in TypeScript](https://github.com/mmanela/chutzpah/wiki/running-unit-tests-written-in-typescript)

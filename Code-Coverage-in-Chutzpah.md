@@ -69,8 +69,15 @@ The other option for configuring code coverage is the chutzpah.json file. There 
     } 
 
 
-You can also force coverage to always be gathered by setting EnabledCodeCoverage to true. This is very useful when running Chutzpah in a build server.
+You force coverage to __always__ be gathered by setting CodeCoverageExecutionMode to always. This is very useful when running Chutzpah in a build server.
 
     {
-      "EnableCodeCoverage": "true"
+      "CodeCoverageExecutionMode": "Always"
+    }
+
+
+You can force coverage to __never__ be gathered by setting CodeCoverageExecutionMode to Never.
+
+    {
+      "CodeCoverageExecutionMode": "Never"
     }

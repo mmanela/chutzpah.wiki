@@ -1,0 +1,34 @@
+With Chutzpah when your unit tests are not passing or working as expected you have a few different options for debugging them.
+
+## Debugging in Browser
+The best and most consistent way to debug JS unit tests is to open them in a browser and use the browser's built in developer tools. There are a few ways to do this with Chutzpah. If you are using the command line executable you can run:
+
+```
+chutzpah.console.exe myTest.js /openInBrowser
+```
+
+This will launch the test in the default browser. You can also specify the browser you want (either IE, Chrome or Firefox):
+
+```
+chutzpah.console.exe myTest.js /openInBrowser firefox
+```
+
+If you are using the Chutzpah Context Menu extension you can launch the test in a browser from the right-click menu.
+
+
+## Debugging in Visual Studio
+If you are using either of the Chutzpah Visual Studio extensions you can also (as of version 4.1.0) debug your JS tests from inside of the IDE. You can set breakpoints in your JS files and launch using the Visual Studio Debugger by clicking:
+
+__Debug Tests__ when using the Chutzpah Test Adapter Plugin
+
+or
+
+__Run Chutzpah With -> Debugger__ when using the Chutzpah 
+
+
+Chutzpah will then launch InternetExplorer and attach the Visual Studio Debugger to it.
+
+__NOTE:__ Before this will work you must ensure script debugging is enabled by going  Tools->Internet Options->Advanced and unchecking both __Disable script debugging__ settings.
+
+
+

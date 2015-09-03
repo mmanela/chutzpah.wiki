@@ -31,7 +31,7 @@ The settings file is a text file with json content of the following format:
         
         "CodeCoverageExcludes": [],
 
-        "EnableCodeCoverage": "true|false|null",
+        "CodeCoverageExecutionMode": "Manual|Always|Never",
 
         "References": [],
 
@@ -79,7 +79,7 @@ The chutzpah.json file supports the following properties
 
 **RootReferencePathMode** – This property determines what directory a rooted reference path refers to. In a test file Chutzpah parses the <reference path="" /> tags to determine your test dependencies. By default  (the _DriveRoot_ setting) if you write <reference path="\a.js" /> Chutzpah will look for a.js under C:\ (assuming you are running your test in the C drive). However, if you set this property to _SettingsFileDirectory_ Chutpah will now look for a.js relative to the location of the chutzpah.json file. This is useful if you have a large project and want to minimize the number of long reference paths.
 
-**EnableCodeCoverage** - If True, forces code coverage to run always. If null or not not set, allows code coverage to run if invoked using test adapter, command line or context menu options (default). If False, forces code coverage to never run. 
+**CodeCoverageExecutionMode** - If Always, forces code coverage to run always. If null or not not set, allows code coverage to run if invoked using test adapter, command line or context menu options (default). If Never, forces code coverage to never run. 
 
 **CodeCoverageIncludes** - The collection code coverage file patterns to include in coverage. These are in glob format. If you specify none all files are included.
 

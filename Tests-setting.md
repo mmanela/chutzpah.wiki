@@ -13,6 +13,7 @@ For **filtering** Chutzpah will skip test files which don’t match the tests se
 | Path |	The path to either a file or a folder. If given a folder, it will be scanned recursively. This path can be relative to the location of the chutzpah.json file. |
 | Includes	| This is an optional array of include glob patterns. This is used when the Path is a folder. Only files matching the Include pattern will be added. |
 | Excludes	| This is an optional array of exclude glob patterns. This is used when the path is a folder. All files matching the exclude pattern will not be added. |
+| ExpandReferenceComments | This option (which default to false), indicates that you want Chutzpah to open the test file and search for reference comments (e.g. /// <reference).
 
 ## Example:
 This file shows a few different ways you can write the test settings.

@@ -7,6 +7,7 @@ The references setting allows you to specify which files/folders to use/scan to 
 | Excludes	| This is an optional array of exclude glob patterns. This is used when the path is a folder. All files matching the exclude pattern will not be added. |
 | IncludeInTestHarness	| This determines if the reference should be injected into the test harness. When referencing files like .d.ts or files that you plan to load using require.js you should set this to false. Defaults to true. |
 | IsTestFrameworkFile	| Indicated that this references should be placed directly after the test framework files (like QUnit.js) in the test harness. This ensures that this file is injected into the test harness before almost all other files. Defaults to false. |
+| ExpandReferenceComments | This option (which default to false), indicates that you want Chutzpah to open the referenced file and search for reference comments (e.g. /// <reference).
 
 ## Examples
 
