@@ -25,7 +25,7 @@ __Debug Tests__ when using the Chutzpah Test Adapter Plugin
 
 or
 
-__Run Chutzpah With -> Debugger__ when using the Chutzpah 
+__Run Chutzpah With -> Debugger__ when using the Chutzpah Context Menu Extension 
 
 ![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/contextmenu_debugger.png)
 
