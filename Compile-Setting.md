@@ -50,10 +50,10 @@ _chutzpah.json_
        "Executable": "compile.bat"
       },
      "References": [
-       {"Include": "**/src/**.ts", "Exclude": "**/src/**.d.ts" }
+       {"Includes": ["**/src/**.ts"], "Excludes": ["**/src/**.d.ts"] }
      ],
      "Tests": [
-       { "Include": "**/test/**.ts", "Exclude": "**/test/**.d.ts" }
+       { "Includes": ["**/test/**.ts"], "Excludes": ["**/test/**.d.ts"] }
      ]
     }
 
@@ -86,10 +86,10 @@ _chutzpah.json_
        "Arguments": "-NoProfile %chutzpahsettingsdir%\\compile.ps1"
       },
      "References": [
-       {"Include": "**/src/**.ts", "Exclude": "**/src/**.d.ts" }
+       {"Includes": ["**/src/**.ts"], "Excludes": ["**/src/**.d.ts"] }
      ],
      "Tests": [
-       { "Include": "**/test/**.ts", "Exclude": "**/test/**.d.ts" }
+       { "Includes": ["**/test/**.ts"], "Excludes": ["**/test/**.d.ts"] }
      ]
     }
 
@@ -121,10 +121,10 @@ _chutzpah.json_
        "OutDirectory": "out"
       },
      "References": [
-       {"Include": "**/src/**.ts", "Exclude": "**/src/**.d.ts" }
+       {"Includes": ["**/src/**.ts"], "Excludes": ["**/src/**.d.ts"] }
      ],
      "Tests": [
-       { "Include": "**/test/**.ts", "Exclude": "**/test/**.d.ts" }
+       { "Includes": ["**/test/**.ts"], "Excludes": ["**/test/**.d.ts"] }
      ]
     }
 
