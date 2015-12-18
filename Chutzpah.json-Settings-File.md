@@ -110,7 +110,6 @@ This file tells Chutzpah to use QUnit and to place the test harness next to the 
 This file tells Chutzpah to convert TypeScript to ES5 code and to place the test harness in a custom directory:
 
     {
-        "TypeScriptCodeGenTarget" : "ES5",
         "TestHarnessLocationMode": "Custom",
         "TestHarnessDirectory": "../Some/Folder"
     }
