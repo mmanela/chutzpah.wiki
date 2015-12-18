@@ -15,6 +15,14 @@ chutzpah.console.exe myTest.js /openInBrowser firefox
 
 If you are using the Chutzpah Context Menu extension you can launch the test in a browser from the right-click menu.
 
+## Debugging with Tracing
+Chutzpah is able to generate a detailed trace log to help troubleshoot issues.  Running
+
+```
+chutzpah.console.exe myTest.js /trace
+```
+
+Generates a chutzpah.log file which will have details about everything chutzpah tried to do.
 
 ## Debugging in Visual Studio
 If you are using either of the Chutzpah Visual Studio extensions you can also (as of version 4.1.0) debug your JS tests from inside of the IDE. You can set breakpoints in your JS files and launch using the Visual Studio Debugger by clicking:
@@ -36,5 +44,4 @@ Chutzpah will then launch Internet Explorer and attach the Visual Studio Debugge
 __NOTE:__ Before this will work you must ensure script debugging is enabled in IE by going  Tools->Internet Options->Advanced and unchecking both __Disable script debugging__ settings.
 
 ![](https://raw.githubusercontent.com/mmanela/chutzpah/master/doc/images/IEScriptSettingsForDebugger.png)
-
 
