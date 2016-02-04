@@ -1,4 +1,18 @@
-One of the most important steps to having Chutzpah successfully run your tests is to set up your file references correctly. You accomplish this in two ways. One is adding a special file reference comment at the top of your files:
+One of the most important steps to having Chutzpah successfully run your tests is to set up your file references correctly. You accomplish this in two ways. 
+
+
+The first (and recommended) is using the references setting in the [Chutzpah.json Settings File](https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File):
+
+
+    {
+        "References": [
+            { "Path": "someDependency.js" },
+            { "Path": "some/folder", "Includes": ["**.js"], "Excludes": ["**Resource*"] }
+        ]
+        
+    }
+
+This is the most clear and flexible way to add references. However, Chutzpah also supports a second way by adding a special file reference comment at the top of your files:
 
 
     /// <reference path="someDependency.js" />
@@ -14,15 +28,6 @@ If you want to include a whole directory of files you can just specify a folder:
 
 Chutzpah will the recursively scan that folder to find all references.
 
-The other way to add references is using the references setting in the [Chutzpah.json Settings File](https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File):
-
-
-    {
-        "References": [
-            { "Path": "someDependency.js" },
-            { "Path": "some/folder", "Includes": ["**.js"], "Excludes": ["**Resource*"] }
-        ]
-    }
 
 
 ## Excluding References

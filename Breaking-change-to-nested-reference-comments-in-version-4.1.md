@@ -6,7 +6,7 @@ Chutzpah 4.1 made a change to when it will scan your file for ```/// <reference`
 
 ```
 	"Tests": [
-		{ "Path": "Tests", "Include": "*.Spec.*", "ExpandReferenceComments":  "true" }
+		{ "Path": "Tests", "Includes": ["*.Spec.*"], "ExpandReferenceComments":  "true" }
 	]
 ```
 

@@ -120,7 +120,9 @@ The chutzpah.json file needed to run this sample is:
           "Mode": "External",
           "Extensions": [".ts"],
           "ExtensionsWithNoOutput": [".d.ts"],
-          "OutDirectory": "out"
+          "Paths": [
+           { "OutputPath": "out" } 
+          ]
        },
     }
     

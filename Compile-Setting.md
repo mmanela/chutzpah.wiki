@@ -7,17 +7,27 @@ You should ideally configure this compile setting to use the same mechanism you 
 | ------ | -------  | ----------- |
 | Extensions	| []	| The extensions of the files which are getting compiled (e.g. .ts). |
 | ExtensionsWithNoOutput	| []	| The extensions of files which take part in compile but have no build output. This is used for cases like TypeScript declaration files which share a .ts extension. They have .d.ts extension and are part of compilation but have no output. You must tell Chutzpah about these if you want the SkipIfUnchanged setting to work. Otherwise Chutzpah will think these are missing output. |
-| SourceDirectory	| Chutzpah.json directory	| The root directory where all the sources the command compiles are below. This lets Chutzpah know where in the out dir it should find each reference file |
-| OutDirectory	| Chutzpah.json directory	| The directory where the compiled files are output to |
+| Paths  | Assumes Chutzpah.json directory for both SourcePath and OutputPath | The collection of path mapping from source directory/file to output directory/file |
 | WorkingDirectory	| Chutzpah.json directory	| This is the working directory of the process which executes the command. |
 | Executable	| null	| The path to an executable which Chutzpah executes to perform the batch compilation. Chutzpah will try to resolve the path relative to the settings directory. But if can’t find the file there you must give it a full path. |
 | Arguments	| null	| The arguments to pass to the command |
 | Timeout	| 30000 (5 minutes)	| How long to wait for compile to finish in milliseconds? |
 | SkipIfUnchanged	| true	| Skips the execution if all files Chutzpah knows about are older than all of the output files. This is defaulted to true but if you hit issues since it is possible Chutzpah might not know about all the files your compilation is using then you can turn this off. Ideally you should tell Chutzpah about these files using the references and tests settings since this setting helps Chutzpah not need to even invoke the executable if it figures out it’s not needed. |
-| Mode | Executable | Determines how this compile setting is used. By default it is in **Executable** mode where it will require you provide an executable which Chutzpah will run if it sees it finds missing .js for input file. If you set this to **External** then Chutzpah will ignore the Executable, Arguments settings and assume you have some external process which is compiling. In this case Chutzpah will use the SourceDirectory and OutDirectory options to try to find your .js files for the input files. If it can't find them it will trace an error but still attempt to proceed.|
+| Mode | Executable | Determines how this compile setting is used. By default it is in **Executable** mode where it will require you provide an executable which Chutzpah will run if it sees it finds missing .js for input file. If you set this to **External** then Chutzpah will ignore the Executable, Arguments settings and assume you have some external process which is compiling. In this case Chutzpah will use the Paths settings to try to find your .js files for the input files. If it can't find them it will trace an error but still attempt to proceed.|
 | UseSourceMaps | false | Attempt to find and use source maps when generating code coverage to show coverage in terms of source files instead of generated files |
+| IgnoreMissingFiles | false | Determines if Chutzpah should ignore missing files and not throw |
 
-For the Executable, Arguments and OutDirectory fields Chutzpah lets you put in variables which get expanded at execution time. These can be system environment variables like %comspec% as well as the set of Chutzpah provided variables below:
+
+The **Paths** setting contains the following properties:
+
+| Field	 | Default	| Description |
+| ------ | -------  | ----------- |
+| SourcePath | Chutzpah.json directory | A directory that contains source files or a source file itself |
+| OutputPath | Chutzpah.json directory | The directory or file that the corresponding SourcePath compiles to |
+| OutputPathType | Folder | The type (file or folder) that OutputPath refers to. If not specified Chutzpah will try to take a best guess by assuming it is a file if it has a .js extension |
+
+
+For the Executable, Arguments and Path fields Chutzpah lets you put in variables which get expanded at execution time. These can be system environment variables like %comspec% as well as the set of Chutzpah provided variables below:
 
 | Variable | Description |
 | -------- | ----------- |
@@ -33,9 +43,9 @@ Many users of TypeScript and CoffeeScript use IDE tooling which will already pro
 
 ### Examples 
 
-As part of this release I have included several examples which show different combinations of these settings. Below I will highlight three examples. One runs your compilation code using a .bat file, one uses a .ps1 file and the last runs an MSBuild project file. For each of these samples I will cover some interesting parts but for a complete picture please [browse the full code of the samples](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation).
+As part of this release I have included several examples which show different combinations of these settings. To see more please [browse the full code of the samples](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation).
 
-All of the samples below assume you have tsc.exe in your system path.
+The below samplese assume you have tsc.exe in your system path. 
 
 **Using a .bat file**
 
@@ -66,7 +76,7 @@ _compile.bat_
 
 A couple interesting things about this example:
 
-* It doesn’t set the outdirectory since the compile.bat command is compiling them in place.
+* It doesn’t set the Paths since the compile.bat command is compiling them in place relative to the chutzpah.json location.
 * It gives a relative path for compile.bat since it is in the same directory as the chutzpah.json file
 * It provides .d.ts as the ExtensionsWithNoOutput since although .d.ts are part of the compilation process they produce no output. This helps Chutzpah be smart about when it needs to run the compile executable.
 
@@ -81,7 +91,9 @@ _chutzpah.json_
      "Compile": {
        "Extensions": [".ts"],
        "ExtensionsWithNoOutput": [".d.ts"],
-       "OutDirectory": "out",
+       "Paths": [
+           { "OutputPath": "_out" } 
+       ],
        "Executable": "%powershellexe%",
        "Arguments": "-NoProfile %chutzpahsettingsdir%\\compile.ps1"
       },
@@ -101,7 +113,7 @@ _compile.ps1_
 
 A couple interesting things about this example:
 
-* It sets the outdirectory in the chutzpah.json to match the outDir setting in the call to tsc.exe in compile.ps1. This tells Chutzpah where to find the .js files.
+* It sets the OutputPath in the Paths setting to match the outDir setting in the call to tsc.exe in compile.ps1. This tells Chutzpah where to find the .js files.
 * It uses the %powershellexe% variable that Chutzpah provides to get the full path to powershell.exe in the executable field.
 * It uses the %chutzpahsettingsdir% variable in the arguments field to build the full path to the compile.ps1.
 
@@ -118,7 +130,9 @@ _chutzpah.json_
        "ExtensionsWithNoOutput": [".d.ts"],
        "Executable": "%msbuildexe%",
        "Arguments": "/t:CompileTS ",
-       "OutDirectory": "out"
+       "Paths": [
+           { "OutputPath": "_out" } 
+       ]
       },
      "References": [
        {"Includes": ["**/src/**.ts"], "Excludes": ["**/src/**.d.ts"] }
@@ -151,3 +165,43 @@ A couple interesting things about this example:
 * The %msbuildexe% variable that Chutzpah provides is used in the executable field to get the full path to msbuild.exe.
 * The arguments field calls the compile.proj using a specific target (CompileTS). You may notice this command doesn’t mention the project file compile.proj. In this sample it is assuming that is the only project file. If you wanted to be explicit you could change the arguments to: compile.proj /t:CompileTS
  
+ 
+ 
+ 
+** Mapping multiple source files to one merged output file **
+
+[This sample](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation/TypeScriptToSingleFile) demonstrates having chutzpah map source paths to a single output file.
+
+_chutzpah.json_
+
+    {
+    // Batching is required to make this work if you are included your test files in the 
+    // merged js file. Otherwise, Chutzpah will double count tests
+    "EnableTestFileBatching": true,
+    "Compile": {
+        "Extensions": [".ts"],
+        "ExtensionsWithNoOutput": [".d.ts"],
+        "Executable": "compile.bat",
+        "UseSourceMaps": true,
+        "Paths" : [
+
+          // Map all source files to the single merged output file
+          { "OutputPath": "_out/merged.js" }
+        ]
+    },
+    "References": [
+        {"Includes": ["*/src/*.ts"], "Excludes": ["*/src/*.d.ts"] }
+    ],
+    "Tests": [
+        { "Includes": ["*/test/*.ts"], "Excludes": ["*/test/*.d.ts"] }
+    ]
+    }
+    
+
+_compile.bat_
+
+    @echo off
+    tsc.cmd src/StringLib.ts src/MathLib.ts test/StringLibTests.ts test/MathLibTests.ts --sourcemap --declaration --outFile _out/merged.js
+    
+One catch here is that this will merge multiple test files into the same output file. This would usually cause tests to get run more than once but by using the **EnableTestFileBatching** that issue is avoided. 
+Another option is to merge only source files together and leave test as individual files. You can see that approach in [this sample](https://github.com/mmanela/chutzpah/tree/master/Samples/Compilation/TypeScriptToSingleFileExceptForTests).

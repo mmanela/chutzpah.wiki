@@ -51,7 +51,15 @@ The settings file is a text file with json content of the following format:
 
         "UserAgent": "<Custom user agent to use during testing>",
 
-        "Transforms": []
+        "Transforms": [],
+        
+        "EnableTracing": true|false,
+        
+        "TraceFilePath": "<Path to log file. Defaults to %temp%/chutzpah.log>",
+        
+        "Parallelism": "<Max degree of parallelism for Chutzpah. Defaults to number of CPUs>",
+        
+        "BrowserArguments": <A map of browser name (keys) to corresponding browser arguments (values), i.e.; { 'chrome': '--allow-file-access-from-files' }.>
     }
 
 The chutzpah.json file supports the following properties
