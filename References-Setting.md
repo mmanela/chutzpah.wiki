@@ -42,6 +42,7 @@ Include all .js files in a folder unless their name contains the word Resource:
 
 
 Include an HTML template injected into the body.
+
     {
         "References": [
             { "Path": "template.html" }
