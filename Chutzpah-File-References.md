@@ -65,5 +65,21 @@ The beginning forward slash will tell Chutzpah to find that file at the root of 
     }
 
 
-Click this link to lean more of the [Chutzpah.json Settings File]
+
+
+## HTML Template Injection
+Chutzpah supports injecting HTML templates you reference into the test page. You can do this through the chutzpah.json file or the reference comments. For example, below shows how to inject your html template and have it wrapped in a script tag. Read more about the configuration [options here](https://github.com/mmanela/chutzpah/wiki/References-Setting/_edit).
+
+**Using Chutzpah.json**
+
+    {
+        "References": [
+            { "Path": "template.html", "TemplateOptions": {"Mode": "Script", "Id": "MyTemplate", "Type": "text/ng-template" }
+        ]
+    }
+
+**Using a reference comment in a .js file**
+
+    /// <template path="template.html" mode="script" id="MyTemplate" type="text/ng-template" /> 
+
 
