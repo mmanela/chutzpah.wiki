@@ -8,6 +8,18 @@ The references setting allows you to specify which files/folders to use/scan to 
 | IncludeInTestHarness	| This determines if the reference should be injected into the test harness. When referencing files like .d.ts or files that you plan to load using require.js you should set this to false. Defaults to true. |
 | IsTestFrameworkFile	| Indicated that this references should be placed directly after the test framework files (like QUnit.js) in the test harness. This ensures that this file is injected into the test harness before almost all other files. Defaults to false. |
 | ExpandReferenceComments | This option (which default to false), indicates that you want Chutzpah to open the referenced file and search for reference comments (e.g. /// <reference).
+| TemplateOptions | Additional options to specify if this reference is an HTML file to determine how Chutzpah should treate it |
+
+
+
+The template options object contains the following properties
+
+| Name | Description |
+| ---- | ----------- |
+| Mode | The mode tells Chutzpah how to inject this template. Either **Raw** (directly inject into body) or **Script** ( wrap in a script tag) |
+| Id   | If mode is set to script, determines what Id attribute value to place on the script tag |
+| Type | If mode is set to script, determines what Type attribute value to place on the script tag |
+
 
 ## Examples
 
@@ -25,5 +37,23 @@ Include all .js files in a folder unless their name contains the word Resource:
     {
         "References": [
             { "Path": "src/Code", "Includes": ["*.js"], "Excludes": ["*Resource*"] }
+        ]
+    }
+
+
+Include an HTML template injected into the body.
+    {
+        "References": [
+            { "Path": "template.html" }
+        ]
+    }
+
+
+
+Configure an HTML template to be wrapped in a script tag with an Id and Type (good for AngularJS projects)
+
+    {
+        "References": [
+            { "Path": "template.html", "TemplateOptions": {"Mode": "Script", "Id": "MyTemplate", "Type": "text/ng-template" }
         ]
     }
