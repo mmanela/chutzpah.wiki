@@ -15,3 +15,4 @@ In the settings file, the transformers to run are configured via the [Transforms
 | trx | Output results to a Visual Studio Trx file |
 | nunit2 | Output results to NUnit-style XML file |
 | coveragehtml | Outputs the default Chutzpah coverage HTML |
+| coveragejson |  Outputs the default Chutzpah coverage JSON |
