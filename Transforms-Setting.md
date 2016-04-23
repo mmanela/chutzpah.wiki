@@ -24,6 +24,8 @@ Output test coverage data as LCOV file to C:\temp\lcov.dat, and as JUnit-compati
 
     {
         "Transforms": [
+            { "Name": "coveragehtml", "Path": "coveragehtml.html" },
+            { "Name": "coveragejson", "Path": "coveragejson.json" },
             { "Name": "lcov", "Path": "lcov.dat" },
             { "Name": "junit", "Path": "junit.xml" },
             { "Name": "trx", "Path": "trx.trx" },
