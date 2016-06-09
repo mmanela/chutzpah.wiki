@@ -1,4 +1,4 @@
-Chutzpah support [QUnit](http://docs.jquery.com/QUnit), [Jasmine](https://jasmine.github.io/)  and [Mocha](https://mochajs.org/) unit tests.
+Chutzpah support [QUnit](http://qunitjs.com/), [Jasmine](https://jasmine.github.io/)  and [Mocha](https://mochajs.org/) unit tests.
 
 Below are examples of a basic setup for QUnit tests:
 
