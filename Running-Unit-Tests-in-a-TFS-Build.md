@@ -9,7 +9,7 @@ You need to set the EnableTracing flag in the .runsettings file:
     <?xml version="1.0" encoding="utf-8"?>
     <RunSettings>
      <ChutzpahAdapterSettings>
-       <EnabledTracing>True</EnabledTracing>
+       <EnabledTracing>true</EnabledTracing>
      </ChutzpahAdapterSettings>
     </RunSettings>
 
