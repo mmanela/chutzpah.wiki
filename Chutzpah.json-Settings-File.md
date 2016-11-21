@@ -33,7 +33,9 @@ The settings file is a text file with json content of the following format:
 
         "CodeCoverageExecutionMode": "Manual|Always|Never",
 
-        "CodeCoverageSuccessPercentage": <Number from 0 to 100>
+        "CodeCoverageSuccessPercentage": <Number from 0 to 100>,
+
+        "CodeCoverageTimeout": <Timeout in milliseconds>
 
         "References": [],
 
@@ -41,7 +43,9 @@ The settings file is a text file with json content of the following format:
 
         "CustomTestHarnessPath": "<Path to custom test harness file>",
 
-        "Compile": <A compile configuration object>,
+        "Compile": [<A compile configuration object>](https://github.com/mmanela/chutzpah/wiki/compile-setting),
+
+        "Server": [<A server configuration object>](https://github.com/mmanela/chutzpah/wiki/server-setting),
 
         "TestPattern": "<Regex test name pattern>",
 
@@ -80,6 +84,7 @@ The chutzpah.json file supports the following properties
 
 **Compile** - [Using the compile setting](https://github.com/mmanela/chutzpah/wiki/compile-setting)
 
+**Server** - [Using the server setting](https://github.com/mmanela/chutzpah/wiki/server-setting)
 
 **TestFileTimeout** - The time to wait for tests in a file to finish in milliseconds
 
@@ -96,6 +101,8 @@ The chutzpah.json file supports the following properties
 **CodeCoverageExcludes** - The collection code coverage file patterns to exclude in coverage. These are in glob format. If you specify none no files are excluded.
 
 **CodeCoverageSuccessPercentage** - The percentage of lines should be covered to show the coverage output as success or failure. By default, this is 60.
+
+**CodeCoverageTimeout** - The timeout in milliseconds for how long to wait to instrument each file for code coverage. Defaults to 5000ms.
 
 **CustomTestHarnessPath** - The CustomTestHarnessPath setting allows you to override the default template Chutzpah uses for the HTML test harness. This is an advanced feature which should only be used as a last resort. Read how to use it in [Customizable HTML harness generation](https://github.com/mmanela/chutzpah/wiki/Customizable-HTML-harness-generation).
 
