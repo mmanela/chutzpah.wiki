@@ -43,9 +43,9 @@ The settings file is a text file with json content of the following format:
 
         "CustomTestHarnessPath": "<Path to custom test harness file>",
 
-        "Compile": [<A compile configuration object>](https://github.com/mmanela/chutzpah/wiki/compile-setting),
+        "Compile": <A compile configuration object>,
 
-        "Server": [<A server configuration object>](https://github.com/mmanela/chutzpah/wiki/server-setting),
+        "Server": <A server configuration object>,
 
         "TestPattern": "<Regex test name pattern>",
 
