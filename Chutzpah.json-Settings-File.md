@@ -84,7 +84,7 @@ The chutzpah.json file supports the following properties
 
 **Compile** - [Using the compile setting](https://github.com/mmanela/chutzpah/wiki/compile-setting)
 
-**Server** - [Using the server setting](https://github.com/mmanela/chutzpah/wiki/server-setting)
+**Server** - [Using the server setting](https://github.com/mmanela/chutzpah/wiki/server-mode)
 
 **TestFileTimeout** - The time to wait for tests in a file to finish in milliseconds
 
