@@ -1,5 +1,8 @@
 Chutzpah’s new code coverage features is built on top of the great open source library Blanket.js. When you run with code coverage enabled it will use [Blanket.js](http://blanketjs.org/) to instrument the files under test and gather the coverage results. You can perform code coverage from the command line and both Visual Studio plugins. 
 
+## Known Limitations
+Chutzpah uses Blanket.js to do code coverage. However, Blanket.js does __not__ support System.js. So, generating coverage for Angular2 will not work :(
+
 ## Command Line
 
 To get code coverage from the command line you pass the /coverage flag to chutzpah.console.exe. 
