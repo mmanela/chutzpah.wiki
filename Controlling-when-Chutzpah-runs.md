@@ -7,3 +7,20 @@ There are a pair of methods to use:
 ```window.chutzpah.start()``` - This tells Chutzpah to start listening for tests explicitly. 
 
 
+__Example__
+```
+window.chutzpah.preventAutoStart();
+
+
+// Use setTimeout to delay when the test gets loaded
+// this demonstrated who Chutzpah preventAutoStart/start can be used.
+setTimeout(function() {
+  
+  test("Some Test", function() {
+
+    ok(true);
+  });
+  
+  window.chutzpah.start();
+}, 500);
+```
