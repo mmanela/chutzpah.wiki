@@ -15,6 +15,7 @@ The best documentation is examples so please take a look at the [Samples folder]
 * [Showing code coverage](https://github.com/mmanela/chutzpah/wiki/code-coverage-in-chutzpah)
 * [Running unit tests in a TFS Build](https://github.com/mmanela/chutzpah/wiki/Running-Unit-Tests-in-a-TFS-Build)
 * [Running against a remote url](https://github.com/mmanela/chutzpah/wiki/running-against-a-remote-url)
+* [Controlling when Chutzpah runs](https://github.com/mmanela/chutzpah/wiki/Controlling-when-Chutzpah-runs)
 * [Customizable test harness generation](https://github.com/mmanela/chutzpah/wiki/customizable-html-harness-generation)
 * [Visual Studio Extensions](https://github.com/mmanela/chutzpah/wiki/chutzpah-visual-studio-extensions)
 * [How it works](https://github.com/mmanela/chutzpah/wiki/how-chutzpah-works)
