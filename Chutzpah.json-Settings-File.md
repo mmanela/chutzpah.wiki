@@ -15,6 +15,8 @@ The settings file is a text file with json content of the following format:
 
         "InheritFromParent": "true|false",
 
+        "InheritFromPtah": "<Path to another chutzpah.json>",
+
         "IgnoreResourceLoadingErrors": "true|false"
         
         "TestFileTimeout": "<Timeout in milliseconds>",
