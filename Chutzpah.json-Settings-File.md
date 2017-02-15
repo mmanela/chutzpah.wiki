@@ -33,6 +33,8 @@ The settings file is a text file with json content of the following format:
         
         "CodeCoverageExcludes": [],
 
+        "CodeCoverageIgnores": [],
+
         "CodeCoverageExecutionMode": "Manual|Always|Never",
 
         "CodeCoverageSuccessPercentage": <Number from 0 to 100>,
@@ -101,6 +103,8 @@ The chutzpah.json file supports the following properties
 **CodeCoverageIncludes** - The collection code coverage file patterns to include in coverage. These are in glob format. If you specify none all files are included.
 
 **CodeCoverageExcludes** - The collection code coverage file patterns to exclude in coverage. These are in glob format. If you specify none no files are excluded.
+
+**CodeCoverageIgnores** - This is an advanced property to use if you are having issues with CodeCoverageExcludes. When you list a file in CodeCoverageExcludes, Chutzpah will not even instrument that file using the Blanket.js engine. This can give performance improvements but in some situations can change the loading order of your files. This can cause test failures for some people. In that situation, CodeCoverageIgnores is the right option. It still lets the coverage engine instrument file but the results of coverage are ignored.
 
 **CodeCoverageSuccessPercentage** - The percentage of lines should be covered to show the coverage output as success or failure. By default, this is 60.
 
