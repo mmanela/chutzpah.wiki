@@ -23,7 +23,7 @@ Using Chrome with custom path
 ```
 {
   "Engine": "Chrome",
-    "EngineOptions": { 
+   "EngineOptions": { 
         "ChromeBrowserPath": "C:\\node_modules\\puppeteer\\.local-chromium\\win64-588429\\chrome-win32\\chrome.exe"
     }
 }
