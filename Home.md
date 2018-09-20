@@ -2,7 +2,7 @@
 The best documentation is examples so please take a look at the [Samples folder](https://github.com/mmanela/chutzpah/tree/master/Samples/) in the source tree.
 
 ## Using Chutzpah
-
+* [Choosing Phantom, JsDom or Chrome for running tests](https://github.com/mmanela/chutzpah/wiki/Browser-Engines)
 * [Running JavaScript unit tests](https://github.com/mmanela/chutzpah/wiki/Running-JavaScript-tests-with-chutzpah)
 * [Debugging JavaScript unit tests](https://github.com/mmanela/chutzpah/wiki/Debugging-Unit-Tests)
 * [Chutzpah.json Settings File](https://github.com/mmanela/chutzpah/wiki/Chutzpah.json-Settings-File)
