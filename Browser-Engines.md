@@ -3,10 +3,10 @@ As of version 4.4, Chutzpah now lets you choose which browser engine to run your
 **Phantom**
 This is the default but eventually will be replace with JsDom. 
 
-**JSDom** _(BETA)_
+**JSDom**
 This is a virtual dom environment that enables fast tests but is not really a browser
 
-**Chrome** _(BETA)_
+**Chrome** 
 This uses a instance of Chrome or Chromium found on the local machine. Chutzpah will try to find the browser on the box, but if it can't you should specific the location in EngineOptions.
 
 
